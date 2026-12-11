@@ -7,30 +7,9 @@ This project presents an interactive Power BI dashboard built using the Goodread
 
 Power BI Report: https://1drv.ms/u/c/78076a078fa8baad/IQByNgC1FsdLQZtQI0QjvPz_Aful3De6FZQiKZAFK6s0lVY?e=OY6Tma 
 
-📊 Dashboard Features
-KPIs
-Total Books
-Total Authors
-Total Genres
-Total Pages
-Total Ratings
-Reviews
-Average Ratings
-Visualizations
-Books Published by Year
-Top 10 Genres by Books
-Top 10 Authors by Books
-Top 10 Books by Rating
-Binding Style Distribution
-Interactive Filters
-Binding Style Slicer
+<img width="3122" height="2268" alt="image" src="https://github.com/user-attachments/assets/6f82066a-d06d-4982-a5d6-3f3342037773" />
 
-🛠️ Tools & Technologies
-Power BI
-Power Query
-Data Modeling
-DAX
-Data Visualization
 
 📸 Dashboard Preview
-<img width="1540" height="862" alt="image" src="https://github.com/user-attachments/assets/e16995e2-631d-43fb-a684-0ea5e060879c" />
+<img width="1540" height="861" alt="image" src="https://github.com/user-attachments/assets/98c11cf8-b229-4935-8d3f-a84d3e700106" />
+
